@@ -26,10 +26,10 @@ content-type: application/json
 | 404 (Not Found) | The server can not find the requested resource. |
 | 500 (Internal Server Error) | The server has encountered a situation it does not know how to handle. |
 
-## HTTP Request
-Example request.
-Get all the gunpla.
-Curl
+## HTTP Request   
+Example request.   
+Get all the gunpla.   
+Curl   
 ```
 @app.get("/gunpla/")
 async def root():
